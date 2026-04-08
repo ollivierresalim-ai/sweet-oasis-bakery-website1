@@ -1,0 +1,72 @@
+/* Global body background for all pages */
+body {
+  background: linear-gradient(to bottom right, #fff8f0, #fce5d2);
+  color: #3a2c1a; /* deep brown text */
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #8b4513; /* chocolate brown */
+  font-weight: 700;
+}
+
+/* Navbar overrides */
+.navbar {
+  background-color: #f4a261 !important; /* warm bakery orange */
+}
+.navbar-brand, .nav-link {
+  color: #fff !important;
+}
+.nav-link:hover {
+  color: #ffe8d6 !important; /* cream hover */
+}
+
+/* Hero section */
+.hero {
+  background: linear-gradient(rgba(58, 44, 26, 0.6), rgba(58, 44, 26, 0.6)),
+              url("images/bakery-front.jpg") no-repeat center center;
+  background-size: cover;
+  color: #fff;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(58, 44, 26, 0.2);
+}
+.card-title {
+  color: #8b4513;
+}
+.card-text {
+  color: #3a2c1a;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #e76f51;
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #d65a3a;
+}
+.btn-success {
+  background-color: #2a9d8f;
+  border: none;
+}
+.btn-success:hover {
+  background-color: #21867a;
+}
+
+/* Footer */
+footer {
+  background-color: #f4a261;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}

@@ -1,0 +1,21 @@
+/* External Style Sheet Rules */
+/* Embedded CSS Style Rule Application */
+
+body{
+  background-color: #BD00A1;
+  background-image: url("../images/lizards.jpg");
+  background-repeat: no-repeat;
+  background-position: 10px 10px;
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: 'Courier New';
+}
+
+h1, h2, h3{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: black;
+}
+
+p{
+  color: black;
+}

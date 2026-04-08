@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Sweet Oasis Bakery products – fresh bread, cakes, pastries, and cookies made daily.">
+  <title>Sweet Oasis Bakery – Products</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-light">
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-warning shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Sweet Oasis</a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="signup.html">Sign Up</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="text-center my-5 container">
+    <h1 class="display-5 fw-bold">Our Bakery Delights</h1>
+    <p class="lead text-muted">Freshly baked every day, crafted with love and care.</p>
+  </header>
+
+  <!-- Product Grid -->
+  <main class="container my-5">
+    <div class="row g-4">
+
+      <!-- Product Card Template -->
+      <!-- Repeat block for each product -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="images/artisan-bread.jpg" class="card-img-top img-fluid" alt="Fresh artisan bread" loading="lazy">
+          <div class="card-body text-center d-flex flex-column">
+            <h5 class="card-title">Artisan Bread</h5>
+            <p class="card-text small text-muted">Crispy crust, soft inside – perfect for any meal.</p>
+            <a href="#" class="btn btn-primary mt-auto">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="images/cheesecake.jpg" class="card-img-top img-fluid" alt="Creamy cheesecake" loading="lazy">
+          <div class="card-body text-center d-flex flex-column">
+            <h5 class="card-title">Cheesecake</h5>
+            <p class="card-text small text-muted">Rich, moist, and indulgent – a true classic.</p>
+            <a href="#" class="btn btn-primary mt-auto">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="images/pastries.jpg" class="card-img-top img-fluid" alt="Assorted pastries" loading="lazy">
+          <div class="card-body text-center d-flex flex-column">
+            <h5 class="card-title">Pastries</h5>
+            <p class="card-text small text-muted">Flaky, buttery layers filled with sweet goodness.</p>
+            <a href="#" class="btn btn-primary mt-auto">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="images/cookies.jpg" class="card-img-top img-fluid" alt="Fresh baked cookies" loading="lazy">
+          <div class="card-body text-center d-flex flex-column">
+            <h5 class="card-title">Cookies</h5>
+            <p class="card-text small text-muted">Crispy edges, chewy centers – baked to perfection.</p>
+            <a href="#" class="btn btn-primary mt-auto">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-4 bg-dark text-light mt-5">
+    <p class="mb-0">&copy; 2026 Sweet Oasis Bakery. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>
